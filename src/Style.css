@@ -1,0 +1,236 @@
+/* ===========
+   GLOBAL
+   =========== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f5f6fa;
+  justify-content: center;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+/* Title */
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* ===========
+   FORM
+   =========== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  background: #4c6fff;
+  color: white;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #3e5ae0;
+}
+
+/* ===========
+   EXPENSE LIST
+   =========== */
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 12px;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.expense-info {
+  flex: 1;
+}
+
+.expense-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.expense-meta {
+  font-size: 13px;
+  color: #777;
+  margin-top: 2px;
+}
+
+.expense-amount {
+  font-size: 18px;
+  font-weight: bold;
+  min-width: 70px;
+  text-align: right;
+}
+
+/* Buttons inside item */
+.btn-edit {
+  background: #ffb400;
+}
+
+.btn-edit:hover {
+  background: #e0a000;
+}
+
+.btn-delete {
+  background: #ff4e4e;
+}
+
+.btn-delete:hover {
+  background: #d43c3c;
+}
+
+/* ===========
+   MODAL
+   =========== */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+/* ========== MOBILE RESPONSIVE RULES ========== */
+
+@media (max-width: 768px) {
+  .container {
+    padding: 12px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .expense-item {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 12px;
+  }
+
+  .expense-amount {
+    text-align: left;
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 18px;
+  }
+
+  input,
+  select {
+    font-size: 14px;
+    padding: 9px;
+  }
+
+  .expense-item {
+    padding: 10px;
+  }
+
+  .expense-title {
+    font-size: 15px;
+  }
+
+  .expense-meta {
+    font-size: 12px;
+  }
+
+  .expense-amount {
+    font-size: 16px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 9px;
+  }
+}
+
+@media (max-width: 360px) {
+  .expense-item {
+    padding: 8px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .expense-amount {
+    font-size: 15px;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    padding: 6px 8px;
+  }
+}
